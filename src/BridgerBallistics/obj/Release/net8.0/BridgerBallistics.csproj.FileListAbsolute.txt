@@ -1,0 +1,12 @@
+/Users/pmurphyjam/Bridger/Bridger/BugLogs/BridgerBallistics/BridgerCSharp/src/BridgerBallistics/bin/Release/net8.0/BridgerBallistics.deps.json
+/Users/pmurphyjam/Bridger/Bridger/BugLogs/BridgerBallistics/BridgerCSharp/src/BridgerBallistics/bin/Release/net8.0/BridgerBallistics.dll
+/Users/pmurphyjam/Bridger/Bridger/BugLogs/BridgerBallistics/BridgerCSharp/src/BridgerBallistics/bin/Release/net8.0/BridgerBallistics.pdb
+/Users/pmurphyjam/Bridger/Bridger/BugLogs/BridgerBallistics/BridgerCSharp/src/BridgerBallistics/obj/Release/net8.0/BridgerBallistics.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pmurphyjam/Bridger/Bridger/BugLogs/BridgerBallistics/BridgerCSharp/src/BridgerBallistics/obj/Release/net8.0/BridgerBallistics.AssemblyInfoInputs.cache
+/Users/pmurphyjam/Bridger/Bridger/BugLogs/BridgerBallistics/BridgerCSharp/src/BridgerBallistics/obj/Release/net8.0/BridgerBallistics.AssemblyInfo.cs
+/Users/pmurphyjam/Bridger/Bridger/BugLogs/BridgerBallistics/BridgerCSharp/src/BridgerBallistics/obj/Release/net8.0/BridgerBallistics.csproj.CoreCompileInputs.cache
+/Users/pmurphyjam/Bridger/Bridger/BugLogs/BridgerBallistics/BridgerCSharp/src/BridgerBallistics/obj/Release/net8.0/BridgerBallistics.sourcelink.json
+/Users/pmurphyjam/Bridger/Bridger/BugLogs/BridgerBallistics/BridgerCSharp/src/BridgerBallistics/obj/Release/net8.0/BridgerBallistics.dll
+/Users/pmurphyjam/Bridger/Bridger/BugLogs/BridgerBallistics/BridgerCSharp/src/BridgerBallistics/obj/Release/net8.0/refint/BridgerBallistics.dll
+/Users/pmurphyjam/Bridger/Bridger/BugLogs/BridgerBallistics/BridgerCSharp/src/BridgerBallistics/obj/Release/net8.0/BridgerBallistics.pdb
+/Users/pmurphyjam/Bridger/Bridger/BugLogs/BridgerBallistics/BridgerCSharp/src/BridgerBallistics/obj/Release/net8.0/ref/BridgerBallistics.dll

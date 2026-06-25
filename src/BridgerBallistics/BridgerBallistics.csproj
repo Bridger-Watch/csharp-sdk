@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>BridgerBallistics</AssemblyName>
+    <RootNamespace>BridgerBallistics</RootNamespace>
+
+    <!-- NuGet package metadata -->
+    <PackageId>BridgerBallistics</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Bridger</Authors>
+    <Company>Bridger</Company>
+    <Description>Drop-in .NET SDK for delivering a ballistic profile to the Bridger app (and onward to the Bridger Watch). Works under .NET MAUI and Xamarin. Zero third-party dependencies.</Description>
+    <PackageTags>bridger;ballistics;maui;ios;android</PackageTags>
+    <GeneratePackageOnBuild>false</GeneratePackageOnBuild>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Allow the test project to exercise internal helpers (PayloadCodec, ImportUrlBuilder, Json). -->
+    <InternalsVisibleTo Include="BridgerBallistics.Tests" />
+  </ItemGroup>
+
+</Project>
